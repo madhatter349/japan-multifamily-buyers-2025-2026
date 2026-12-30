@@ -53,3 +53,30 @@
 - "Based in Japan" = company HQ address in Japan (state TKY/OSA or Japanese postal/ward pattern). Japanese-parent companies with US addresses (e.g. Mitsui Fudosan America, ORIX USA, Sekisui House Asset Management) are recorded separately and not included.
 - The list includes a few individual buyers (e.g. Kyu Kim, Tatsuya Hagiwara).
 - This is US multifamily only (the CoStar account's product); it does not cover other property types.
+
+## Contacts
+
+Added 2026-12-30.
+
+| File | What it is |
+|---|---|
+| `japan_buyers_contacts.csv` | One row per person (545 rows) |
+| `japan_buyers_contacts.json` | Same, with company summary |
+| `japan_buyers_company_contacts.csv` | One row per buyer: HQ, phone, website, employees, counts |
+
+**Coverage:** 18 of the 32 buyers have individual contacts (545 people, 463
+with email, 532 with phone). The other 14 have company-level phone/website in
+`japan_buyers_company_contacts.csv` where CoStar holds them.
+
+**Sources:**
+- `companiesSync.companyDetailSync(companyKey)` — company phone/website/
+  employees and **executive contact keys** (49 executives across 11 buyers),
+  one aliased GraphQL request for all 32 companies.
+- `contactSync.contactListSync(keys)` — hydrate executive keys (20 per request).
+- `contactSync.contactSearchWithListSync` with
+  `contact.company.companyKey` — Directory contacts for each company (32
+  requests, one per company).
+
+**Caveat:** the Directory query for a company can return people at its
+subsidiaries/affiliates (e.g. Mitsui Fudosan America, ORIX USA); the
+`contact_company` column shows the person's actual company.

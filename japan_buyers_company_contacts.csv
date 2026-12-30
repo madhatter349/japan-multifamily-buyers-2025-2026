@@ -1,0 +1,33 @@
+buyer,company_key,hq_address,city,state,zip,phone,website,employees,specialty,sales,sale_value,executives_found,contacts_found
+"Mitsubishi Estate Co., Ltd.",xlnnedq,1 Otemachi,Chiyoda-Ku,TKY,100-0004,011 81 3-3287-5100,http://www.mec.co.jp/,"1,158","Owner, Property Management",12,1428677000.0,6,160
+"Hulic Co., Ltd.",0rgqk02,7-3 Nihombashi Odemmacho,Chuo-Ku,TKY,103-0011,011 81 3-5623-8101,https://www.hulic.co.jp/,234,Owner,8,732050000.0,4,7
+"Sun Frontier Fudousan Co., Ltd.",g99fj0z,1-2-2 Yurakucho,,TKY,100-0006,011 81 3-5521-1301,https://www.sunfrt.co.jp/,-,"Hotel Operation, Owner",8,98363000.0,0,2
+ORIX Corporation,3pzewtd,2-4 Hamamatsucho,Minato-Ku,TKY,105-0013,011 81 6-6578-1600,http://www.orix.co.jp/,"31,000",Owner,6,115100000.0,3,40
+"Kenedix, Inc.",xpq2qyp,"Hibiya Parkfront, 2-1-6 Uchisaiwaicho",Chiyoda-Ku,TKY,100-0011,011 81 3-5157-6100,http://www.kenedix.com/eng/,474,Owner,5,410000000.0,7,12
+Yamasa Group,4cbh3wh,362-1 Takao Niimi-shi,,,718-0003,011 81 3-3837-2349,https://www.yamasa.co.jp/index_en.html,-,Owner,4,0.0,0,0
+Daito Trust Construction Co Ltd,1ee0l05,"2-16-1, Konan",,TKY,108-8211,011 81 70-3852-3996,https://www.kentaku.co.jp/,200,Owner,3,45999325.0,0,4
+Tokyu Fudosan Holdings Corp,s2z16z5,1-21 Dogenzaka,Shibuya-Ku,TKY,150-0043,011 81 3-6455-1122,https://www.tokyu-fudosan-hd.co.jp/english/,89,"Hotel Operation, Owner, Property Management",2,62137500.0,0,13
+Hankyu Hanshin Properties Corporation,x3jzh3p,"Hankyu Terminal Bldg., 1-1-4 Shibata, Kita-ku",Osaka,OSA,530-0012,011 81 6-6376-4727,https://www.hhp.co.jp/en/,"1,008","Hotel Operation, Owner",2,59460000.0,0,0
+General Co. LTD,v54631e,"215-20 Chuo, Joto-Ku",,,536-0005,011 81 6-6933-1290,https://www.general.co.jp/english/company/index.html,263,Owner,2,12160000.0,0,1
+Sekisui House,dpqfbxl,1-88 Oyodonaka,Osaka,OSA,531-0076,011 81 3-6447-4870,https://www.sekisuihouse.com.au/,"16,616",Owner,1,299000000.0,9,92
+"Fuyo General Lease Co., Ltd.",87der11,"Kojimachi Garden Tower, 5-1-1, Kojimachi",,TKY,102-0083,011 81 3-5275-8800,https://www.fgl.co.jp/eng/,-,Owner,1,176500000.0,0,0
+"Success Pro Co., Ltd.",xy4t5dq,"3-4 Kojimachi, Chiyoda-ku",,TKY,102-0083,011 81 3-5275-3570,https://www.success-pro.co.jp/en/,-,Owner,1,42600000.0,0,0
+Sanyo Sangyo Inc.,2tkqpd8,1-16 Shittechuo,,,314-0112,,,-,Owner,1,26000000.0,0,1
+"YOKOMORI MFG.Co.,LTD.",g97gxxw,"1-47-1, Sasazuka",,TKY,151-0073,011 81 3-3460-9211,https://www.yokomori.co.jp/english/,530,Owner,1,22800000.0,0,0
+"Maruishi Pharmaceutical Co., Ltd.",yzehvpr,2-4-2 Imazu-Naka,,OSA,538-0042,011 81 6-6964-3100,https://www.maruishi-pharm.co.jp/english/,-,,1,18150000.0,0,0
+Hanshin Juken,x6nyfgm,1-1-64 Ebie,Osaka-Shi,OSA,553-0001,011 81 6-6447-0001,https://hanshinjuken.com/,-,"Hotel Operation, Owner",1,18025000.0,1,3
+Hikari Power Z Co Ltd,061p4w1,3-18-6 Toranomon,,,105-0001,,,-,Owner,1,15200000.0,0,1
+Kajima Corporation,2yb102c,3-1 Motoakasaka 1-chome,,TKY,107-8388,011 81 3-5544-1111,http://www.kajima.co.jp/,"8,080","Landlord Representation, Owner",1,14000000.0,0,62
+"Mitsui Fudosan Co., Ltd.",jmmq634,"1-1, Nihonbashi-Muromachi 2-chome",,TKY,103-0022,011 81 3-3323-7111,https://www.mitsuifudosan.co.jp/,"1,981","Hotel Operation, Owner",1,11500000.0,10,63
+Sanwa Holdings Corporation,n4envjq,2-1 Nishi-Shinjuku,Shinjuku City,TKY,160-0490,011 81 3-3346-3019,https://www.sanwa-hldgs.co.jp/english/,"11,474",Owner,1,10850000.0,1,22
+"Norbil Trust Co., Ltd.",tlkvskc,12-32 Akasaka 1-chome,Minato-Ku,TKY,107-6011,011 81 3-3868-3335,https://norbil.co.jp/,-,Owner,1,10400000.0,0,0
+Kyu Kim,z650w0w,"6-34-20 Jingumae, Mancy's Harajuku Shibuya-Ku",,,150-0001,,,-,,1,6650000.0,0,0
+Tatsuya Hagiwara,jyhxg44,1-9-35-404 ROPPONGI MINATO-KU,,,106-0032,,,-,,1,3550000.0,0,0
+Takefumi Uematsu,s529qk7,2-3 Tachibanadori Nishi,,MIY,880-0001,011 81 72-761-9253,,-,,1,3150000.0,0,0
+Keiko Kawai,jle7rq5,6-8-4 Tokiwacho,,EHI,794-0015,011 81 81-8625-6724,,-,,1,2820000.0,0,0
+Yukinori Kamibayashi,9qwtcy6,13-1 Higashihazemachi,,KAG,761-8054,011 81 87-865-2333,,-,,1,2750000.0,0,0
+"BELLUNA Co., Ltd.",eszrthm,"4-2 Miyamoto-cho, Ageo-shi",Saitama,SAI,362-8688,011 81 48-776-8092,https://www.belluna.co.jp/,"3,825","Hotel Operation, Owner",1,2450000.0,4,4
+Syowa Sangyo Inc,zdyjm3w,10-1 Ginza 6-chome,,,104-0061,,https://www.syowa.com/en/,-,,1,2200000.0,0,0
+Tazono Urban Corporation,5fxq1qq,1-6-26 Bashaku,,,802-0077,011 81 93-521-9338,,-,,1,0.0,0,0
+"Tokio Marine Asset Management Co., Ltd.",50cxl1m,8-2-1 Marunouchi,Chiyoda City,TKY,100-0005,011 81 3-3212-8421,https://www.tokiomarinehd.com/en/,500,Owner,1,0.0,2,32
+Marubeni Corporation,b0hxjc8,1-4 Otemachi,Chiyoda-Ku,TKY,100-0004,011 81 3-3282-2111,https://www.marubeni.com/,"50,200",Owner,1,0.0,2,26
