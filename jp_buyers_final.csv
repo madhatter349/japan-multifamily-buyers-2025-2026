@@ -1,0 +1,33 @@
+name,company_id,company_key,hq_address,city,state,zip,sales,value,website,phone,owner_type,primary_practice,in_global_top2000
+"Mitsubishi Estate Co., Ltd.",157155351,xlnnedq,1 Otemachi,Chiyoda-Ku,TKY,100-0004,12,1428677000.0,http://www.mec.co.jp,011 81 3-3287-5100,Developer - National,Investment/Ownership,True
+"Hulic Co., Ltd.",196411781,0rgqk02,7-3 Nihombashi Odemmacho,Chuo-Ku,TKY,103-0011,8,732050000.0,https://www.hulic.co.jp,011 81 3-5623-8101,REOC,Investment/Ownership,True
+"Sun Frontier Fudousan Co., Ltd.",185247361,g99fj0z,1-2-2 Yurakucho,,TKY,100-0006,8,98363000.0,https://www.sunfrt.co.jp/,011 81 3-5521-1301,Developer - Regional,Investment/Ownership,True
+ORIX Corporation,163487341,3pzewtd,2-4 Hamamatsucho,Minato-Ku,TKY,105-0013,6,115100000.0,http://www.orix.co.jp,011 81 6-6578-1600,Investment Manager,Investment/Ownership,True
+"Kenedix, Inc.",196413581,xpq2qyp,"Hibiya Parkfront, 2-1-6 Uchisaiwaicho",Chiyoda-Ku,TKY,100-0011,5,410000000.0,http://www.kenedix.com/eng/,011 81 3-5157-6100,Investment Manager,Investment/Ownership,True
+Yamasa Group,246254371,4cbh3wh,362-1 Takao Niimi-shi,,,718-0003,4,0.0,https://www.yamasa.co.jp/index_en.html,011 81 3-3837-2349,Other - Private,Investment/Ownership,True
+Daito Trust Construction Co Ltd,191066171,1ee0l05,"2-16-1, Konan",,TKY,108-8211,3,45999325.0,https://www.kentaku.co.jp/,011 81 70-3852-3996,Other - Private,Investment/Ownership,True
+Tokyu Fudosan Holdings Corp,271972201,s2z16z5,1-21 Dogenzaka,Shibuya-Ku,TKY,150-0043,2,62137500.0,https://www.tokyu-fudosan-hd.co.jp/english/,011 81 3-6455-1122,Developer - National,,True
+Hankyu Hanshin Properties Corporation,196466031,x3jzh3p,"Hankyu Terminal Bldg., 1-1-4 Shibata, Kita-ku",Osaka,OSA,530-0012,2,59460000.0,https://www.hhp.co.jp/en/,011 81 6-6376-4727,Developer - National,Investment/Ownership,True
+General Co. LTD,295518401,v54631e,"215-20 Chuo, Joto-Ku",,,536-0005,2,12160000.0,https://www.general.co.jp/english/company/index.html,011 81 6-6933-1290,Other - Private,Investment/Ownership,False
+Sekisui House,185193831,dpqfbxl,1-88 Oyodonaka,Osaka,OSA,531-0076,1,299000000.0,https://www.sekisuihouse.com.au/,011 81 3-6447-4870,Developer - National,Investment/Ownership,False
+"Fuyo General Lease Co., Ltd.",220674031,87der11,"Kojimachi Garden Tower, 5-1-1, Kojimachi",,TKY,102-0083,1,176500000.0,https://www.fgl.co.jp/eng/,011 81 3-5275-8800,Corporation,Investment/Ownership,False
+"Success Pro Co., Ltd.",218349421,xy4t5dq,"3-4 Kojimachi, Chiyoda-ku",,TKY,102-0083,1,42600000.0,https://www.success-pro.co.jp/en/,011 81 3-5275-3570,Other - Private,Investment/Ownership,False
+Sanyo Sangyo Inc.,298834501,2tkqpd8,1-16 Shittechuo,,,314-0112,1,26000000.0,,,Corporation,Investment/Ownership,False
+"YOKOMORI MFG.Co.,LTD.",324303161,g97gxxw,"1-47-1, Sasazuka",,TKY,151-0073,1,22800000.0,https://www.yokomori.co.jp/english/,011 81 3-3460-9211,Corporation,Investment/Ownership,False
+"Maruishi Pharmaceutical Co., Ltd.",346245271,yzehvpr,2-4-2 Imazu-Naka,,OSA,538-0042,1,18150000.0,https://www.maruishi-pharm.co.jp/english/,011 81 6-6964-3100,Corporation,Investment/Ownership,False
+Hanshin Juken,327656781,x6nyfgm,1-1-64 Ebie,Osaka-Shi,OSA,553-0001,1,18025000.0,https://hanshinjuken.com/,011 81 6-6447-0001,Developer - National,Investment/Ownership,False
+Hikari Power Z Co Ltd,227394701,061p4w1,3-18-6 Toranomon,,,105-0001,1,15200000.0,,,Individual,Investment/Ownership,False
+Kajima Corporation,196329971,2yb102c,3-1 Motoakasaka 1-chome,,TKY,107-8388,1,14000000.0,http://www.kajima.co.jp,011 81 3-5544-1111,Corporation,Investment/Ownership,False
+"Mitsui Fudosan Co., Ltd.",176901081,jmmq634,"1-1, Nihonbashi-Muromachi 2-chome",,TKY,103-0022,1,11500000.0,https://www.mitsuifudosan.co.jp/,011 81 3-3323-7111,Investment Manager,Investment/Ownership,False
+Sanwa Holdings Corporation,186757271,n4envjq,2-1 Nishi-Shinjuku,Shinjuku City,TKY,160-0490,1,10850000.0,https://www.sanwa-hldgs.co.jp/english/,011 81 3-3346-3019,Corporation,Investment/Ownership,False
+"Norbil Trust Co., Ltd.",258244391,tlkvskc,12-32 Akasaka 1-chome,Minato-Ku,TKY,107-6011,1,10400000.0,https://norbil.co.jp/,011 81 3-3868-3335,Other - Private,Investment/Ownership,False
+Kyu Kim,298761861,z650w0w,"6-34-20 Jingumae, Mancy's Harajuku Shibuya-Ku",,,150-0001,1,6650000.0,,,Individual,Investment/Ownership,False
+Tatsuya Hagiwara,322509211,jyhxg44,1-9-35-404 ROPPONGI MINATO-KU,,,106-0032,1,3550000.0,,,Individual,Investment/Ownership,False
+Takefumi Uematsu,327184091,s529qk7,2-3 Tachibanadori Nishi,,MIY,880-0001,1,3150000.0,,011 81 72-761-9253,Individual,Investment/Ownership,False
+Keiko Kawai,338799641,jle7rq5,6-8-4 Tokiwacho,,EHI,794-0015,1,2820000.0,,011 81 81-8625-6724,Individual,Investment/Ownership,False
+Yukinori Kamibayashi,327268711,9qwtcy6,13-1 Higashihazemachi,,KAG,761-8054,1,2750000.0,,011 81 87-865-2333,Individual,Investment/Ownership,False
+"BELLUNA Co., Ltd.",157169841,eszrthm,"4-2 Miyamoto-cho, Ageo-shi",Saitama,SAI,362-8688,1,2450000.0,https://www.belluna.co.jp/,011 81 48-776-8092,Developer - National,Investment/Ownership,False
+Syowa Sangyo Inc,202728711,zdyjm3w,10-1 Ginza 6-chome,,,104-0061,1,2200000.0,https://www.syowa.com/en/,,Corporation,Investment/Ownership,False
+Tazono Urban Corporation,314393741,5fxq1qq,1-6-26 Bashaku,,,802-0077,1,0.0,,011 81 93-521-9338,Individual,Investment/Ownership,False
+"Tokio Marine Asset Management Co., Ltd.",187330921,50cxl1m,8-2-1 Marunouchi,Chiyoda City,TKY,100-0005,1,0.0,https://www.tokiomarinehd.com/en/,011 81 3-3212-8421,Insurance Company,,False
+Marubeni Corporation,185981621,b0hxjc8,1-4 Otemachi,Chiyoda-Ku,TKY,100-0004,1,0.0,https://www.marubeni.com/,011 81 3-3282-2111,Corporation,Investment/Ownership,False
